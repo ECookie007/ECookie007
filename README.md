@@ -4,7 +4,7 @@
 
 I work at the intersection of IT operations, cloud/security fundamentals, and solo product engineering: explicit rules, small composable pieces, offline tests, measurable decisions, and human approval before anything irreversible happens.
 
-[Portfolio site](https://ecookie007.github.io/cookieforge-pages/) · [LinkedIn](https://www.linkedin.com/in/emirkancetin/) · [Credly](https://www.credly.com/users/emirkan-cetin) · [GitHub](https://github.com/ECookie007) · [Email](mailto:cookieforge.studio@gmail.com)
+[Portfolio site](https://ecookie007.github.io/cookieforge-pages/) · [LinkedIn](https://www.linkedin.com/in/emirkancetin/) · [GitHub](https://github.com/ECookie007) · [Email](mailto:cookieforge.studio@gmail.com)
 
 ---
 
@@ -12,7 +12,7 @@ I work at the intersection of IT operations, cloud/security fundamentals, and so
 
 Ontario College Advanced Diploma in **Computer Systems Technology** from Seneca College (**3.6 GPA, with Honours**), with hands-on experience across Linux and Windows support, networking, Azure fundamentals, access control, and security operations.
 
-- **Certifications (39 total on Credly):** CompTIA A+, Network+, Security+, CIOS and CSIS stackable certifications; Microsoft Certified: Azure Fundamentals (AZ-900); Google Cybersecurity Specialization; Red Hat System Administration I (RH124); ServiceNow IT Leadership Professional Certificate; ISO 27001:2022-Compliant Cybersecurity; Microsoft/LinkedIn Career Essentials in Cybersecurity and Generative AI; Learning PowerShell.
+- **Certifications (39 total):** CompTIA A+, Network+, Security+, CIOS and CSIS stackable certifications; Microsoft Certified: Azure Fundamentals (AZ-900); Google Cybersecurity Specialization; Red Hat System Administration I (RH124); ServiceNow IT Leadership Professional Certificate; ISO 27001:2022-Compliant Cybersecurity; Microsoft/LinkedIn Career Essentials in Cybersecurity and Generative AI; Learning PowerShell.
 - **Professional experience:** Technical Support Specialist at **Envysion, a Motorola Solutions Company** and **TEKsystems Canada Corp**; IT Technician at **Compugen Inc**; Security System Installer/Integrator at **RapIT Eye Security Integration Inc.**
 - **Hands-on toolkit:** Linux/Red Hat administration, Windows Server/Active Directory, VLANs, DNS/DHCP, VPN, routing and switching, Azure, access control/ACL configuration, ISO-compliant imaging, ticketing/SLA support, PowerShell, Python, SQL and Bash.
 - **Education project:** Hybrid Cloud Network on Azure — multiple VMs with mail, MariaDB, Apache, DNS and DHCP services, diagnosed with Wireshark/TCPdump and terminal tooling.
