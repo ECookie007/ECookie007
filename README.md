@@ -1,14 +1,25 @@
 # Hi, I'm ECookie007 👋
 
-**Solo engineer building self-hosted AI systems, polished mobile games, and automated media pipelines.**
+**IT Operations & Secure Infrastructure Specialist building reliable systems, polished mobile games, and automated media pipelines.**
 
-I like software that runs reliably without a babysitter: explicit rules, small composable pieces, offline tests, measurable decisions, and human approval before anything irreversible happens.
+I work at the intersection of IT operations, cloud/security fundamentals, and solo product engineering: explicit rules, small composable pieces, offline tests, measurable decisions, and human approval before anything irreversible happens.
 
-[Portfolio site](https://ecookie007.github.io/cookieforge-pages/) · [GitHub](https://github.com/ECookie007) · [Email](mailto:cookieforge.studio@gmail.com)
+[Portfolio site](https://ecookie007.github.io/cookieforge-pages/) · [LinkedIn](https://www.linkedin.com/in/emirkancetin/) · [Credly](https://www.credly.com/users/emirkan-cetin) · [GitHub](https://github.com/ECookie007) · [Email](mailto:cookieforge.studio@gmail.com)
 
 ---
 
-## What I build
+## IT, cloud & security foundation
+
+Ontario College Advanced Diploma in **Computer Systems Technology** from Seneca College (**3.6 GPA, with Honours**), with hands-on experience across Linux and Windows support, networking, Azure fundamentals, access control, and security operations.
+
+- **Certifications (39 total on Credly):** CompTIA A+, Network+, Security+, CIOS and CSIS stackable certifications; Microsoft Certified: Azure Fundamentals (AZ-900); Google Cybersecurity Specialization; Red Hat System Administration I (RH124); ServiceNow IT Leadership Professional Certificate; ISO 27001:2022-Compliant Cybersecurity; Microsoft/LinkedIn Career Essentials in Cybersecurity and Generative AI; Learning PowerShell.
+- **Professional experience:** Technical Support Specialist at **Envysion, a Motorola Solutions Company** and **TEKsystems Canada Corp**; IT Technician at **Compugen Inc**; Security System Installer/Integrator at **RapIT Eye Security Integration Inc.**
+- **Hands-on toolkit:** Linux/Red Hat administration, Windows Server/Active Directory, VLANs, DNS/DHCP, VPN, routing and switching, Azure, access control/ACL configuration, ISO-compliant imaging, ticketing/SLA support, PowerShell, Python, SQL and Bash.
+- **Education project:** Hybrid Cloud Network on Azure — multiple VMs with mail, MariaDB, Apache, DNS and DHCP services, diagnosed with Wireshark/TCPdump and terminal tooling.
+
+---
+
+## Engineering projects
 
 ### Self-hosted AI orchestration
 
@@ -19,17 +30,16 @@ An always-on agent platform that routes work through reusable skills, bounded su
 - Three-seat review council for risky decisions
 - Watchdogs for health, backups, isolation, and memory hygiene
 - Local-first stores: Git, SQLite, systemd, and plain Markdown
-- **32 offline suites / 3,100+ tests** across the automation workspace
+- **33 offline suites / 3,192 tests** at last vault check
 
 ### Ironline Bastion — Android game
 
 A portrait merge + wave tower-defense game built in plain JavaScript on HTML5 Canvas, wrapped with Capacitor for Android.
 
 - Deterministic fixed-step simulation with seeded wave generation
-- Four authored stages, Endless mode, Daily modifiers, bosses, curses, and Forge Runes
-- **Tactical Orders** (Steady / Volley / Bulwark) for mid-wave risk/reward decisions
+- Four authored stages, Endless mode, Daily modifiers, bosses, curses, Forge Runes, and **Tactical Orders**
 - Synthesized WebAudio score and combat layers, English + Turkish
-- **366 game tests + 19 repo tests**, headless browser checks, balance snapshots, and a one-command signed release build
+- **366 game tests + 19 repo tests**, balance snapshots, headless browser checks, and a one-command signed release build
 - Current build: **0.21.0 / versionCode 22**
 
 ### Automated media pipeline
@@ -75,7 +85,7 @@ flowchart LR
 
 ## Stack
 
-`Python` · `JavaScript` · `HTML5 Canvas` · `Android / Capacitor / Gradle` · `SQLite` · `systemd` · `FFmpeg` · `WebAudio` · `Git`
+`Python` · `JavaScript` · `HTML5 Canvas` · `Android / Capacitor / Gradle` · `SQLite` · `systemd` · `FFmpeg` · `WebAudio` · `Git` · `Linux` · `Azure` · `PowerShell` · `ServiceNow`
 
 ---
 
